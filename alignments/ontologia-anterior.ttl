@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix edintorg: <https://edint.es/def/organizaciones#> .
+@prefix old: <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#> .
+@prefix schema: <http://schema.org/> .
+
+# Alineamiento entre la ontología anterior <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion>
+# y la Ontología EDINT de Organizaciones <https://edint.es/def/organizaciones>.
+# skos:exactMatch = mismo significado; skos:closeMatch = equivalente aproximado.
+# Los términos antiguos sin equivalente no aparecen aquí; están marcados como
+# owl:deprecated en el repositorio de la ontología antigua.
+
+<https://edint.es/def/organizaciones/alignments/ontologia-anterior>
+    rdfs:label "Alineamiento con la ontología anterior"@es , "Alignment with the previous ontology"@en ;
+    dcterms:source <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion> , <https://edint.es/def/organizaciones> ;
+    dcterms:created "2026-11-28"^^xsd:date .
+
+old:EntidadDerechoPublico skos:exactMatch edintorg:PublicLawEntity .
+old:UnidadOrganica skos:exactMatch edintorg:OrganicUnit .
+old:ambitoCompetencias skos:closeMatch edintorg:hasCompetenceRegion .
+old:estadoEntidad skos:exactMatch edintorg:hasOrganizationStatus .
+old:nivelAdministracion skos:exactMatch edintorg:hasAdministrationLevel .
+old:tipoEntidad skos:exactMatch edintorg:hasOrganizationType .
+old:unidadRaiz skos:exactMatch edintorg:dependsOnRoot .
+old:disposicionLegal skos:exactMatch edintorg:legalProvision .
+old:identificadorExterno skos:exactMatch edintorg:externalIdentifier .
+old:nivelJerarquico skos:exactMatch edintorg:hierarchicalLevel .
+old:observacionBaja skos:exactMatch edintorg:deregistrationNote .

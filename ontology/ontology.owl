@@ -123,6 +123,7 @@ It is an update of a previous version of the ontology that extended the W3C Orga
                 <widoco:vocabularyIRI rdf:resource="https://edint.es/def/infraestructura"/>
             </rdf:Description>
         </widoco:vocabularyLabel>
+        <dcterms:replaces rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion"/>
     </owl:Ontology>
     
 
