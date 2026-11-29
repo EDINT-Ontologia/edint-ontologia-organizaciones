@@ -210,5 +210,5 @@ Para la raíz de un nivel de administración, este campo deberá ser 0. Para la 
     sh:name "has competence region"@en,
         "tiene ámbito de competencia"@es ;
     sh:nodeKind sh:BlankNodeOrIRI ;
-    sh:path :hasCompeteceRegion .
+    sh:path :hasCompetenceRegion .
 
