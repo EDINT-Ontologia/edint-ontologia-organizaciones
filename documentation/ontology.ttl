@@ -37,6 +37,7 @@ It is an update of a previous version of the ontology that extended the W3C Orga
                                        <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
                                        <http://purl.org/dc/terms/modified> "2026-09-17"^^xsd:date ;
                                        <http://purl.org/dc/terms/publisher> _:genid6 ;
+                                       <http://purl.org/dc/terms/replaces> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion> ;
                                        <http://purl.org/dc/terms/title> "EDINT Public Organizations Ontology"@en ,
                                                                         "Ontología EDINT de Organizaciones Públicas"@es ;
                                        <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintorg" ;
@@ -140,6 +141,10 @@ _:genid10 rdfs:label "DBpedia Ontology"@en ,
 <http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
 
 
+###  http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/vocab/vann/preferredNamespacePrefix
 <http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
 
@@ -229,24 +234,14 @@ _:genid10 rdfs:label "DBpedia Ontology"@en ,
                                    "tiene nivel de administración"@es .
 
 
-###  https://edint.es/def/organizaciones#hasCompeteceRegion
-:hasCompeteceRegion rdf:type owl:ObjectProperty ;
-                    rdfs:domain :Organization ;
-                    rdfs:range <http://dbpedia.org/ontology/GovernmentalAdministrativeRegion> ;
-                    rdfs:comment "It relates an organization to the administrative region where it exercises its powers."@en ,
-                                 "Relaciona una organización con el ámbito territorial de ejercicio de sus competencias."@es ;
-                    rdfs:label "has competence region"@en ,
-                               "tiene ámbito de competencia"@es .
-
-
 ###  https://edint.es/def/organizaciones#hasCompetenceRegion
 :hasCompetenceRegion rdf:type owl:ObjectProperty ;
-                     rdfs:domain <http://www.w3.org/ns/org#Organization> ;
-                     rdfs:range <http://dbpedia.org/ontology/AdministrativeRegion> ;
-                     rdfs:comment "Territorio sobre el que una organización ejerce sus competencias."@es ,
-                                  "Territory over which an organization exercises its competences."@en ;
+                     rdfs:domain :Organization ;
+                     rdfs:range <http://dbpedia.org/ontology/GovernmentalAdministrativeRegion> ;
+                     rdfs:comment "It relates an organization to the administrative region where it exercises its powers."@en ,
+                                  "Relaciona una organización con el ámbito territorial de ejercicio de sus competencias."@es ;
                      rdfs:label "has competence region"@en ,
-                                "tiene territorio de competencia"@es .
+                                "tiene ámbito de competencia"@es .
 
 
 ###  https://edint.es/def/organizaciones#hasOrganizationStatus
@@ -347,10 +342,6 @@ This definition is consistent with the more detailed definition of a \"public se
                                                rdfs:comment "Mandatory class. Any Organization that is defined as being part of the public sector by a legal framework at any level."@en ;
                                                rdfs:isDefinedBy <http://data.europa.eu/m8g/> ;
                                                rdfs:label "Public Organisation"@en .
-
-
-###  http://dbpedia.org/ontology/AdministrativeRegion
-<http://dbpedia.org/ontology/AdministrativeRegion> rdf:type owl:Class .
 
 
 ###  http://dbpedia.org/ontology/GovernmentalAdministrativeRegion

@@ -374,9 +374,6 @@
     "@id" : "http://www.w3.org/ns/org#Organization"
   } ]
 }, {
-  "@id" : "http://dbpedia.org/ontology/AdministrativeRegion",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
-}, {
   "@id" : "http://dbpedia.org/ontology/GovernmentalAdministrativeRegion",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
@@ -420,6 +417,9 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/publisher",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/replaces",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/goodrelations/v1#BusinessEntity",
@@ -606,6 +606,9 @@
   } ],
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid6"
+  } ],
+  "http://purl.org/dc/terms/replaces" : [ {
+    "@id" : "http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion"
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
@@ -820,7 +823,7 @@
     "@id" : "_:genid11"
   } ]
 }, {
-  "@id" : "https://edint.es/def/organizaciones#hasCompeteceRegion",
+  "@id" : "https://edint.es/def/organizaciones#hasCompetenceRegion",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -841,29 +844,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://dbpedia.org/ontology/GovernmentalAdministrativeRegion"
-  } ]
-}, {
-  "@id" : "https://edint.es/def/organizaciones#hasCompetenceRegion",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "es",
-    "@value" : "Territorio sobre el que una organización ejerce sus competencias."
-  }, {
-    "@language" : "en",
-    "@value" : "Territory over which an organization exercises its competences."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://www.w3.org/ns/org#Organization"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "has competence region"
-  }, {
-    "@language" : "es",
-    "@value" : "tiene territorio de competencia"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://dbpedia.org/ontology/AdministrativeRegion"
   } ]
 }, {
   "@id" : "https://edint.es/def/organizaciones#hasOrganizationStatus",

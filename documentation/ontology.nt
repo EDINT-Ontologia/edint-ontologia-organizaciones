@@ -40,6 +40,7 @@ _:genid5 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" .
 _:genid6 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "FEMP" .
 _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
+<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/replaces> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion> .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/title> "EDINT Public Organizations Ontology"@en .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/title> "Ontología EDINT de Organizaciones Públicas"@es .
 <https://edint.es/def/organizaciones> <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintorg" .
@@ -112,6 +113,9 @@ _:genid10 <http://www.w3.org/2000/01/rdf-schema#label> "DBpedia Ontology"@en .
 # 
 # http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/vocab/vann/preferredNamespacePrefix
 <http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -195,24 +199,14 @@ _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <https://edint.es/def/organizaciones#hasAdministrationLevel> <http://www.w3.org/2000/01/rdf-schema#label> "has administration level"@en .
 <https://edint.es/def/organizaciones#hasAdministrationLevel> <http://www.w3.org/2000/01/rdf-schema#label> "tiene nivel de administración"@es .
 # 
-# https://edint.es/def/organizaciones#hasCompeteceRegion
-<https://edint.es/def/organizaciones#hasCompeteceRegion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://edint.es/def/organizaciones#hasCompeteceRegion> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/organizaciones#Organization> .
-<https://edint.es/def/organizaciones#hasCompeteceRegion> <http://www.w3.org/2000/01/rdf-schema#range> <http://dbpedia.org/ontology/GovernmentalAdministrativeRegion> .
-<https://edint.es/def/organizaciones#hasCompeteceRegion> <http://www.w3.org/2000/01/rdf-schema#comment> "It relates an organization to the administrative region where it exercises its powers."@en .
-<https://edint.es/def/organizaciones#hasCompeteceRegion> <http://www.w3.org/2000/01/rdf-schema#comment> "Relaciona una organización con el ámbito territorial de ejercicio de sus competencias."@es .
-<https://edint.es/def/organizaciones#hasCompeteceRegion> <http://www.w3.org/2000/01/rdf-schema#label> "has competence region"@en .
-<https://edint.es/def/organizaciones#hasCompeteceRegion> <http://www.w3.org/2000/01/rdf-schema#label> "tiene ámbito de competencia"@es .
-# 
 # https://edint.es/def/organizaciones#hasCompetenceRegion
 <https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/org#Organization> .
-<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#range> <http://dbpedia.org/ontology/AdministrativeRegion> .
-<http://dbpedia.org/ontology/AdministrativeRegion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#comment> "Territorio sobre el que una organización ejerce sus competencias."@es .
-<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#comment> "Territory over which an organization exercises its competences."@en .
+<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/organizaciones#Organization> .
+<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#range> <http://dbpedia.org/ontology/GovernmentalAdministrativeRegion> .
+<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#comment> "It relates an organization to the administrative region where it exercises its powers."@en .
+<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#comment> "Relaciona una organización con el ámbito territorial de ejercicio de sus competencias."@es .
 <https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#label> "has competence region"@en .
-<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#label> "tiene territorio de competencia"@es .
+<https://edint.es/def/organizaciones#hasCompetenceRegion> <http://www.w3.org/2000/01/rdf-schema#label> "tiene ámbito de competencia"@es .
 # 
 # https://edint.es/def/organizaciones#hasOrganizationStatus
 <https://edint.es/def/organizaciones#hasOrganizationStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -317,8 +311,6 @@ _:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <http://data.europa.eu/m8g/PublicOrganisation> <http://www.w3.org/2000/01/rdf-schema#comment> "Mandatory class. Any Organization that is defined as being part of the public sector by a legal framework at any level."@en .
 <http://data.europa.eu/m8g/PublicOrganisation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://data.europa.eu/m8g/> .
 <http://data.europa.eu/m8g/PublicOrganisation> <http://www.w3.org/2000/01/rdf-schema#label> "Public Organisation"@en .
-# 
-# http://dbpedia.org/ontology/AdministrativeRegion
 # 
 # http://dbpedia.org/ontology/GovernmentalAdministrativeRegion
 <http://dbpedia.org/ontology/GovernmentalAdministrativeRegion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
