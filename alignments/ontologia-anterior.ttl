@@ -4,7 +4,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix edintorg: <https://edint.es/def/organizaciones#> .
 @prefix old: <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#> .
-@prefix schema: <http://schema.org/> .
+@prefix schema: <https://schema.org/> .
 
 # Alineamiento entre la ontología anterior <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion>
 # y la Ontología EDINT de Organizaciones <https://edint.es/def/organizaciones>.
