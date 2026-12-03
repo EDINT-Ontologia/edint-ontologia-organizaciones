@@ -37,6 +37,7 @@ It is an update of a previous version of the ontology that extended the W3C Orga
                                        <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
                                        <http://purl.org/dc/terms/modified> "2026-09-17"^^xsd:date ;
                                        <http://purl.org/dc/terms/publisher> _:genid6 ;
+                                       <http://purl.org/dc/terms/replaces> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion> ;
                                        <http://purl.org/dc/terms/title> "EDINT Public Organizations Ontology"@en ,
                                                                         "Ontología EDINT de Organizaciones Públicas"@es ;
                                        <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintorg" ;
@@ -57,19 +58,19 @@ It is an update of a previous version of the ontology that extended the W3C Orga
                                                                                        _:genid9 ,
                                                                                        _:genid10 .
 
-_:genid1 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
+_:genid1 <http://xmlns.com/foaf/0.1/name> "Óscar Corcho" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid2 <http://xmlns.com/foaf/0.1/name> "Óscar Corcho" ;
+_:genid2 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid3 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" ;
+_:genid3 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid4 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
+_:genid4 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid5 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
+_:genid5 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
 _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> ;
@@ -116,6 +117,14 @@ _:genid10 rdfs:label "DBpedia Ontology"@en ,
 <http://purl.org/dc/terms/bibliographicCitation> rdf:type owl:AnnotationProperty .
 
 
+###  http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/dc/terms/creator
 <http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
 
@@ -136,8 +145,24 @@ _:genid10 rdfs:label "DBpedia Ontology"@en ,
 <http://purl.org/dc/terms/issued> rdf:type owl:AnnotationProperty .
 
 
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/vocab/vann/preferredNamespacePrefix
@@ -150,6 +175,14 @@ _:genid10 rdfs:label "DBpedia Ontology"@en ,
 
 ###  http://purl.org/vocab/vann/usageNote
 <http://purl.org/vocab/vann/usageNote> rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> rdf:type owl:AnnotationProperty .
 
 
 ###  https://schema.org/affiliation
@@ -193,12 +226,28 @@ _:genid10 rdfs:label "DBpedia Ontology"@en ,
 
 
 #################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
 #    Object Properties
 #################################################################
 
 ###  http://www.w3.org/2004/02/skos/core#inScheme
 <http://www.w3.org/2004/02/skos/core#inScheme> rdf:type owl:ObjectProperty ;
                                                rdfs:comment <http://www.w3.org/2004/02/skos/core#> .
+
+
+###  http://www.w3.org/ns/org#classification
+<http://www.w3.org/ns/org#classification> rdf:type owl:ObjectProperty .
+
+
+###  http://www.w3.org/ns/org#subOrganizationOf
+<http://www.w3.org/ns/org#subOrganizationOf> rdf:type owl:ObjectProperty .
 
 
 ###  https://edint.es/def/organizaciones#dependsOnRoot
@@ -229,24 +278,14 @@ _:genid10 rdfs:label "DBpedia Ontology"@en ,
                                    "tiene nivel de administración"@es .
 
 
-###  https://edint.es/def/organizaciones#hasCompeteceRegion
-:hasCompeteceRegion rdf:type owl:ObjectProperty ;
-                    rdfs:domain :Organization ;
-                    rdfs:range <http://dbpedia.org/ontology/GovernmentalAdministrativeRegion> ;
-                    rdfs:comment "It relates an organization to the administrative region where it exercises its powers."@en ,
-                                 "Relaciona una organización con el ámbito territorial de ejercicio de sus competencias."@es ;
-                    rdfs:label "has competence region"@en ,
-                               "tiene ámbito de competencia"@es .
-
-
 ###  https://edint.es/def/organizaciones#hasCompetenceRegion
 :hasCompetenceRegion rdf:type owl:ObjectProperty ;
-                     rdfs:domain <http://www.w3.org/ns/org#Organization> ;
-                     rdfs:range <http://dbpedia.org/ontology/AdministrativeRegion> ;
-                     rdfs:comment "Territorio sobre el que una organización ejerce sus competencias."@es ,
-                                  "Territory over which an organization exercises its competences."@en ;
+                     rdfs:domain :Organization ;
+                     rdfs:range <http://dbpedia.org/ontology/GovernmentalAdministrativeRegion> ;
+                     rdfs:comment "It relates an organization to the administrative region where it exercises its powers."@en ,
+                                  "Relaciona una organización con el ámbito territorial de ejercicio de sus competencias."@es ;
                      rdfs:label "has competence region"@en ,
-                                "tiene territorio de competencia"@es .
+                                "tiene ámbito de competencia"@es .
 
 
 ###  https://edint.es/def/organizaciones#hasOrganizationStatus
@@ -349,10 +388,6 @@ This definition is consistent with the more detailed definition of a \"public se
                                                rdfs:label "Public Organisation"@en .
 
 
-###  http://dbpedia.org/ontology/AdministrativeRegion
-<http://dbpedia.org/ontology/AdministrativeRegion> rdf:type owl:Class .
-
-
 ###  http://dbpedia.org/ontology/GovernmentalAdministrativeRegion
 <http://dbpedia.org/ontology/GovernmentalAdministrativeRegion> rdf:type owl:Class ;
                                                                rdfs:isDefinedBy <http://dbpedia.org/ontology/> .
@@ -388,8 +423,28 @@ This definition is consistent with the more detailed definition of a \"public se
                                                                                    rdfs:isDefinedBy <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#> .
 
 
+###  http://www.w3.org/2004/02/skos/core#Concept
+<http://www.w3.org/2004/02/skos/core#Concept> rdf:type owl:Class .
+
+
 ###  http://www.w3.org/2004/02/skos/core#ConceptScheme
 <http://www.w3.org/2004/02/skos/core#ConceptScheme> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/org#FormalOrganization
+<http://www.w3.org/ns/org#FormalOrganization> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/org#Organization
+<http://www.w3.org/ns/org#Organization> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/org#OrganizationalUnit
+<http://www.w3.org/ns/org#OrganizationalUnit> rdf:type owl:Class .
+
+
+###  http://www.w3.org/ns/org#Site
+<http://www.w3.org/ns/org#Site> rdf:type owl:Class .
 
 
 ###  https://edint.es/def/infraestructura#Facility
@@ -451,75 +506,75 @@ Morales, F. J. (2007). La Contratación del Sector Público. Recuperado el 17 de
                          <http://xmlns.com/foaf/0.1/name> "Ontology Engineering Group, UPM" .
 
 
-_:genid23 rdfs:label "Territorio (esadm)"@es ,
-                     "Territory (esadm)"@en ;
-          <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
+_:genid23 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> ;
+          <http://xmlns.com/foaf/0.1/name> "FEMP" ;
+          <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 
 _:genid24 rdfs:label "DBpedia Ontology"@en ,
                       "DBpedia Ontology"@es ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <http://dbpedia.org/ontology> .
 
-_:genid25 <http://xmlns.com/foaf/0.1/name> "Óscar Corcho" ;
-           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-
-_:genid26 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" ;
-           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-
-_:genid27 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
-           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-
-_:genid28 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> ;
-           <http://xmlns.com/foaf/0.1/name> "FEMP" ;
-           <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
-
-_:genid29 rdfs:label "DBpedia Ontology"@en ,
-                      "DBpedia Ontology"@es ;
-           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://dbpedia.org/ontology> .
-
-_:genid30 rdfs:label "Infraestructura (edintinf)"@es ,
+_:genid25 rdfs:label "Infraestructura (edintinf)"@es ,
                       "Infrastructure (edintinf)"@en ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/infraestructura> .
 
-_:genid31 rdfs:label "ORG"@en ,
+_:genid26 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
+           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid27 rdfs:label "Infraestructura (edintinf)"@es ,
+                      "Infrastructure (edintinf)"@en ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/infraestructura> .
+
+_:genid28 rdfs:label "ORG"@en ,
                       "ORG"@es ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.w3.org/ns/org#> .
 
-_:genid32 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
+_:genid29 rdfs:label "ORG"@en ,
+                      "ORG"@es ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.w3.org/ns/org#> .
+
+_:genid30 <http://xmlns.com/foaf/0.1/name> "Óscar Corcho" ;
            <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid33 rdfs:label "Territorio (esadm)"@es ,
+_:genid31 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" ;
+           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid32 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
+           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid33 <http://xmlns.com/foaf/0.1/name> "Óscar Corcho" ;
+           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid34 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" ;
+           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid35 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
+           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid36 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
+           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid37 rdfs:label "Territorio (esadm)"@es ,
                       "Territory (esadm)"@en ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
 
-_:genid34 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
+_:genid38 rdfs:label "DBpedia Ontology"@en ,
+                      "DBpedia Ontology"@es ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://dbpedia.org/ontology> .
+
+_:genid39 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
            <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid35 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> ;
+_:genid40 rdfs:label "Territorio (esadm)"@es ,
+                      "Territory (esadm)"@en ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
+
+_:genid41 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
+           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
+
+_:genid42 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> ;
            <http://xmlns.com/foaf/0.1/name> "FEMP" ;
            <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
-
-_:genid36 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" ;
-           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-
-_:genid37 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
-           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-
-_:genid38 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
-           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-
-_:genid39 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
-           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
-
-_:genid40 rdfs:label "Infraestructura (edintinf)"@es ,
-                      "Infrastructure (edintinf)"@en ;
-           <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/infraestructura> .
-
-_:genid41 rdfs:label "ORG"@en ,
-                      "ORG"@es ;
-           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.w3.org/ns/org#> .
-
-_:genid42 <http://xmlns.com/foaf/0.1/name> "Óscar Corcho" ;
-           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
 #################################################################
 #    Annotations
