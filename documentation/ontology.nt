@@ -1,10 +1,10 @@
 <https://edint.es/def/organizaciones> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://edint.es/def/organizaciones> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/organizaciones/0.1.1> .
+<https://edint.es/def/organizaciones> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/organizaciones/0.1.2> .
 <https://edint.es/def/organizaciones> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/ns/org#> .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/abstract> "El propósito de esta ontología es proporcionar un vocabulario común para la representación de las organizaciones públicas en España, así como aspectos relacionados con los organigramas dentro de dichas organizaciones. Es una actualización de una versión previa de la ontología que extendía la ontología del W3C para organizaciones (W3C Organization Ontology). Esta versión adapta esa ontología para cubrir los requisitos EDINT. Como cambios más relevantes, elimina las clases Oficina y Unidad con función de Gestión Económica-Presupuestaria, junto con sus propiedades específicas, e incluye Organización Española como subclase de Organización y edintinf:Equipamiento como subclase de Sede."@es .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/abstract> "The purpose of this ontology is to provide a common vocabulary for representing public organizations in Spain, as well as aspects related to organizational charts within those organizations. It is an update of a previous version of the ontology that extended the W3C Organization Ontology. This version adapts that ontology to meet EDINT requirements. The most relevant changes include removing the Office and Economic-Budgetary Management Unit classes, along with their specific properties, and including Spanish Organizacion as a subclass of Organization and edintinf:Facility as a subclass of Site."@en .
-<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Public Organizations Ontology. EDINT. Revision: v0.1.1."@en .
-<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Organizaciones Públicas. EDINT. Revisión: v0.1.1."@es .
+<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Public Organizations Ontology. EDINT. Revision: v0.1.2."@en .
+<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Organizaciones Públicas. EDINT. Revisión: v0.1.2."@es .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/contributor> "Antonio Ibáñez" .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/contributor> "Carlos Jiménez" .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/contributor> "David Rey Jordán" .
@@ -33,9 +33,9 @@ _:genid5 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 _:genid5 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/description> "El propósito de esta ontología es proporcionar un vocabulario común para la representación de las organizaciones públicas en España, así como aspectos relacionados con los organigramas dentro de dichas organizaciones.\nEs una actualización de una versión previa de la ontología que extendía la ontología del W3C para organizaciones (W3C Organization Ontology). Esta versión adapta esa ontología para cubrir los requisitos EDINT. Como cambios más relevantes, elimina las clases Oficina y Unidad con función de Gestión Económica-Presupuestaria, junto con sus propiedades específicas, e incluye edintinf:Equipamiento como subclase de Sede ."@es .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/description> "The purpose of this ontology is to provide a common vocabulary for representing public organizations in Spain, as well as aspects related to organizational charts within those organizations.\nIt is an update of a previous version of the ontology that extended the W3C Organization Ontology. This version adapts that ontology to meet EDINT requirements. The most relevant changes include removing the Office and Economic-Budgetary Management Unit classes, along with their specific properties, and including edintinf:Facility as a subclass of Site."@en .
-<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/issued> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/issued> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/modified> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/organizaciones> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/organizaciones> <http://purl.org/dc/terms/publisher> _:genid6 .
 _:genid6 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "FEMP" .
@@ -47,8 +47,8 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/organizaciones> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://edint.es/def/organizaciones#" .
 <https://edint.es/def/organizaciones> <http://www.w3.org/2000/01/rdf-schema#label> "Organizaciones Públicas"@es .
 <https://edint.es/def/organizaciones> <http://www.w3.org/2000/01/rdf-schema#label> "Public Organizations"@en .
-<https://edint.es/def/organizaciones> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-organizaciones/releases/tag/v0.1.0> .
-<https://edint.es/def/organizaciones> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
+<https://edint.es/def/organizaciones> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-organizaciones/releases/tag/v0.1.1> .
+<https://edint.es/def/organizaciones> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.2" .
 <https://edint.es/def/organizaciones> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-organizaciones> .
 <https://edint.es/def/organizaciones> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/organizaciones> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .

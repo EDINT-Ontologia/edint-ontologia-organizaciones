@@ -13,12 +13,12 @@
      xmlns:vocab="https://w3id.org/widoco/vocab#"
      xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/organizaciones">
-        <owl:versionIRI rdf:resource="https://edint.es/def/organizaciones/0.1.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/organizaciones/0.1.2"/>
         <owl:imports rdf:resource="http://www.w3.org/ns/org#"/>
         <terms:abstract xml:lang="es">El propósito de esta ontología es proporcionar un vocabulario común para la representación de las organizaciones públicas en España, así como aspectos relacionados con los organigramas dentro de dichas organizaciones. Es una actualización de una versión previa de la ontología que extendía la ontología del W3C para organizaciones (W3C Organization Ontology). Esta versión adapta esa ontología para cubrir los requisitos EDINT. Como cambios más relevantes, elimina las clases Oficina y Unidad con función de Gestión Económica-Presupuestaria, junto con sus propiedades específicas, e incluye Organización Española como subclase de Organización y edintinf:Equipamiento como subclase de Sede.</terms:abstract>
         <terms:abstract xml:lang="en">The purpose of this ontology is to provide a common vocabulary for representing public organizations in Spain, as well as aspects related to organizational charts within those organizations. It is an update of a previous version of the ontology that extended the W3C Organization Ontology. This version adapts that ontology to meet EDINT requirements. The most relevant changes include removing the Office and Economic-Budgetary Management Unit classes, along with their specific properties, and including Spanish Organizacion as a subclass of Organization and edintinf:Facility as a subclass of Site.</terms:abstract>
-        <terms:bibliographicCitation xml:lang="en">EDINT Public Organizations Ontology. EDINT. Revision: v0.1.1.</terms:bibliographicCitation>
-        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Organizaciones Públicas. EDINT. Revisión: v0.1.1.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="en">EDINT Public Organizations Ontology. EDINT. Revision: v0.1.2.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Organizaciones Públicas. EDINT. Revisión: v0.1.2.</terms:bibliographicCitation>
         <terms:contributor>Antonio Ibáñez</terms:contributor>
         <terms:contributor>Carlos Jiménez</terms:contributor>
         <terms:contributor>David Rey Jordán</terms:contributor>
@@ -39,9 +39,9 @@
 Es una actualización de una versión previa de la ontología que extendía la ontología del W3C para organizaciones (W3C Organization Ontology). Esta versión adapta esa ontología para cubrir los requisitos EDINT. Como cambios más relevantes, elimina las clases Oficina y Unidad con función de Gestión Económica-Presupuestaria, junto con sus propiedades específicas, e incluye edintinf:Equipamiento como subclase de Sede .</terms:description>
         <terms:description xml:lang="en">The purpose of this ontology is to provide a common vocabulary for representing public organizations in Spain, as well as aspects related to organizational charts within those organizations.
 It is an update of a previous version of the ontology that extended the W3C Organization Ontology. This version adapts that ontology to meet EDINT requirements. The most relevant changes include removing the Office and Economic-Budgetary Management Unit classes, along with their specific properties, and including edintinf:Facility as a subclass of Site.</terms:description>
-        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:issued>
+        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:issued>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:modified>
         <terms:publisher rdf:nodeID="genid6"/>
         <terms:replaces rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion"/>
         <terms:title xml:lang="en">EDINT Public Organizations Ontology</terms:title>
@@ -50,8 +50,8 @@ It is an update of a previous version of the ontology that extended the W3C Orga
         <vann:preferredNamespaceUri>https://edint.es/def/organizaciones#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="es">Organizaciones Públicas</rdfs:label>
         <rdfs:label xml:lang="en">Public Organizations</rdfs:label>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-organizaciones/releases/tag/v0.1.0"/>
-        <owl:versionInfo>0.1.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-organizaciones/releases/tag/v0.1.1"/>
+        <owl:versionInfo>0.1.2</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-organizaciones"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
